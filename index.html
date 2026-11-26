@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Railway Platform Management System</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="style.css"></head><body>
+<div id="hero"><svg viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c4f8f"/><stop offset=".55" stop-color="#7fb7ea"/><stop offset="1" stop-color="#ffd9a6"/></linearGradient><pattern id="sl" width="50" height="60" patternUnits="userSpaceOnUse"><rect x="8" y="0" width="9" height="60" fill="#7d6244"/></pattern></defs>
+<rect width="1200" height="700" fill="url(#sk)"/><circle cx="1000" cy="140" r="44" fill="#fff4cf" opacity=".9"/>
+<path d="M0 470L120 390 260 460 420 360 600 450 760 380 940 460 1200 370V560H0Z" fill="#6a8db2" opacity=".6"/><path d="M0 520L160 450 330 520 520 440 720 520 900 450 1200 520V600H0Z" fill="#47745a"/>
+<rect y="600" width="1200" height="100" fill="#463d33"/><rect y="610" width="1200" height="70" fill="url(#sl)"/><rect y="590" width="1200" height="12" fill="#707070"/><path d="M0 634H1200M0 664H1200" stroke="#262626" stroke-width="6"/>
+<g fill="#2c2c2c"><rect x="150" y="150" width="10" height="460"/><rect x="520" y="150" width="10" height="460"/><rect x="890" y="150" width="10" height="460"/></g><path d="M100 170H210M470 170H580M840 170H950" stroke="#2c2c2c" stroke-width="6"/>
+<g fill="none" stroke="#1d1d1d" stroke-width="3"><path d="M-10 200Q75 232 155 200T525 200T895 200T1210 200"/><path d="M-10 172Q75 190 155 172T525 172T895 172T1210 172" stroke-width="2"/></g>
+<path d="M250 600V500q0-30 30-30H340l40 40v90Z" fill="#0a3d82"/><rect x="250" y="548" width="130" height="10" fill="#f28a1b"/><path d="M300 485h30l22 25h-52Z" fill="#bfe2ff"/><path d="M330 470L350 330 395 205" stroke="#111" stroke-width="5" fill="none"/><rect x="378" y="198" width="36" height="6" fill="#111"/><circle cx="372" cy="580" r="5" fill="#ffe58a"/>
+<g fill="#eef3f9"><rect x="392" y="480" width="170" height="120" rx="6"/><rect x="572" y="480" width="170" height="120" rx="6"/><rect x="752" y="480" width="170" height="120" rx="6"/><rect x="932" y="480" width="170" height="120" rx="6"/></g><g fill="#0a3d82"><rect x="392" y="540" width="170" height="14"/><rect x="572" y="540" width="170" height="14"/><rect x="752" y="540" width="170" height="14"/><rect x="932" y="540" width="170" height="14"/></g>
+<g fill="#7fc0f2"><rect x="405" y="500" width="30" height="28"/><rect x="450" y="500" width="30" height="28"/><rect x="495" y="500" width="30" height="28"/><rect x="585" y="500" width="30" height="28"/><rect x="630" y="500" width="30" height="28"/><rect x="675" y="500" width="30" height="28"/><rect x="765" y="500" width="30" height="28"/><rect x="810" y="500" width="30" height="28"/><rect x="855" y="500" width="30" height="28"/><rect x="945" y="500" width="30" height="28"/><rect x="990" y="500" width="30" height="28"/><rect x="1035" y="500" width="30" height="28"/></g>
+<g fill="#222"><circle cx="290" cy="620" r="12"/><circle cx="340" cy="620" r="12"/><circle cx="430" cy="620" r="10"/><circle cx="520" cy="620" r="10"/><circle cx="610" cy="620" r="10"/><circle cx="700" cy="620" r="10"/><circle cx="790" cy="620" r="10"/><circle cx="880" cy="620" r="10"/><circle cx="970" cy="620" r="10"/><circle cx="1060" cy="620" r="10"/></g></svg></div>
+
+<section id="login"><div class="lw"><div class="lh"><span class="logo"><svg class="i" viewBox="0 0 24 24"><path d="M6 3h12v12H6zM6 10h12M9 19l-2 2M15 19l2 2M9 15v2h6v-2"/></svg></span><h1>Railway Platform Management System</h1><p>Station Master secure sign-in</p></div>
+<div class="lcard"><h2 id="lt">Sign in</h2><div id="s1"><label>Mobile number</label><input id="mob" inputmode="numeric" maxlength="10" placeholder="10-digit mobile number"><label>Email ID</label><input id="em" type="email" placeholder="you@example.com"><p><button class="btn acc" style="width:100%;justify-content:center" id="send">Send OTP</button></p></div>
+<div id="s2" class="hidden"><p class="note" id="sent"></p><label>6-digit OTP</label><div class="otp" id="otp"></div><p><button class="btn" style="width:100%;justify-content:center" id="ver">Verify &amp; continue</button></p><p class="note"><a href="#" id="back">Change details</a> · <a href="#" id="resend">Resend OTP</a></p></div>
+<p class="note">Demo project: no SMS is sent, so the OTP is shown on screen.</p></div></div></section>
+
+<div id="app" class="hidden"><aside><div class="sb"><span class="logo" style="width:38px;height:38px"><svg class="i" viewBox="0 0 24 24"><path d="M6 3h12v12H6zM6 10h12M9 19l-2 2M15 19l2 2"/></svg></span><span>Platform Control<small>Station Master Console</small></span></div><nav id="nav"></nav>
+<div class="me"><div class="av" id="av">S</div><div><b>Station Master</b><br><span id="who" style="color:#8fa6c2"></span></div><button id="out" title="Logout"></button></div></aside>
+<div class="mainw"><div class="top"><div><h2 id="pt">Dashboard</h2><small>Ludhiana Junction (LDH) · <span id="dt"></span></small></div><div class="ctl"><span class="clock" id="clk">06:00</span><div class="seg" id="spd"></div></div></div>
+<main id="main"></main>
+<footer><div class="in"><div><h5>Helpline numbers</h5><p>General enquiry / complaints: <a href="tel:139">139</a></p><p>IRCTC Care: <a href="tel:14646">14646</a> · <a href="tel:01206610661">0120-6610661</a></p><p>Railway security: <a href="tel:182">182</a></p><p>Vigilance: <a href="tel:1800111321">1800-111-321</a></p></div>
+<div><h5>Contact</h5><p>care@irctc.co.in</p><p>etickets@irctc.co.in</p><p>www.indianrailways.gov.in</p><p>www.irctc.co.in</p></div>
+<div><h5>Emergency</h5><p>Women helpline: 1091</p><p>Ambulance: 102 · Police: 112</p><p>Senior citizen &amp; Divyangjan assistance: 139</p></div>
+<div><h5>Information</h5><p>Refund rules · Terms &amp; Conditions · Privacy Policy · FAQs · Accessibility</p></div></div>
+<div class="copy">© 2026 Railway Platform Management System · Educational simulator, not affiliated with Indian Railways or IRCTC.<br>An Internet Programming project created by <b>SAYAN MANDAL</b>.</div></footer></div></div>
+<div id="toast" class="hidden"></div><div id="modal" class="mod hidden"><div class="mbox" id="mbox"></div></div>
+
+<script src="script.js"></script></body></html>
